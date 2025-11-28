@@ -1,0 +1,16 @@
+{
+  "name": "Daily Chicago Hotels",
+  "cronExpression": "0 9 * * *",
+  "description": "Run daily at 9 AM to scrape Chicago hotels",
+  "input": {
+    "city": "Chicago",
+    "check_in_date": "2025-05-01",
+    "check_out_date": "2025-05-05",
+    "max_results": 20
+  },
+  "options": {
+    "build": "latest",
+    "timeoutSecs": 3600,
+    "memoryMbytes": 2048
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(apify run:*)",
+      "Bash(npx playwright install:*)",
+      "Bash(apify push)",
+      "Bash(node:*)",
+      "Bash(curl -s \"https://api.apify.com/v2/acts/incomparable_layout~boutique-hotel-explorer?token=*\")",
+      "Bash(npx create-next-app:*)",
+      "Bash(npm init -y)",
+      "Bash(npm install:*)",
+      "Bash(cat:*)",
+      "Bash(git config:*)",
+      "Bash(git commit:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)",
+      "Bash(git rm:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

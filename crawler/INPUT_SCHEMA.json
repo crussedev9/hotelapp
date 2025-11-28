@@ -1,0 +1,58 @@
+{
+  "title": "Boutique Hotel Explorer Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "city": {
+      "title": "City",
+      "type": "string",
+      "description": "City name to search for hotels (required)",
+      "editor": "textfield"
+    },
+    "check_in_date": {
+      "title": "Check-in Date",
+      "type": "string",
+      "description": "Check-in date in ISO format (e.g., 2025-12-10)",
+      "editor": "textfield",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "check_out_date": {
+      "title": "Check-out Date",
+      "type": "string",
+      "description": "Check-out date in ISO format (e.g., 2025-12-15)",
+      "editor": "textfield",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "min_rating": {
+      "title": "Minimum Rating",
+      "type": "number",
+      "description": "Minimum hotel rating (0-10)",
+      "editor": "number",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "min_price": {
+      "title": "Minimum Price",
+      "type": "number",
+      "description": "Minimum price per night",
+      "editor": "number",
+      "minimum": 0
+    },
+    "max_price": {
+      "title": "Maximum Price",
+      "type": "number",
+      "description": "Maximum price per night",
+      "editor": "number",
+      "minimum": 0
+    },
+    "max_results": {
+      "title": "Maximum Results",
+      "type": "integer",
+      "description": "Maximum number of hotel listings to extract",
+      "editor": "number",
+      "default": 50,
+      "minimum": 1
+    }
+  },
+  "required": ["city"]
+}

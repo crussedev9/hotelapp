@@ -1,0 +1,35 @@
+{
+  "actorSpecification": 1,
+  "name": "boutique-hotel-explorer",
+  "title": "Boutique Hotel Explorer",
+  "description": "Scrape hotel listings from Travelocity with prices, ratings, and amenities",
+  "version": "1.0",
+  "input": "./INPUT_SCHEMA.json",
+  "dockerfile": "./Dockerfile",
+  "readme": "./README.md",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": [
+              "name",
+              "city",
+              "rating",
+              "price_per_night",
+              "currency",
+              "review_count",
+              "free_cancellation",
+              "url"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
+        }
+      }
+    }
+  }
+}
